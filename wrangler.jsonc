@@ -1,9 +1,23 @@
 {
-  "name": "soko-newswire",
-  "main": "src/index.mjs",
-  "compatibility_date": "2025-11-01",
-  "build": {"command": "node build.mjs"},
-  "kv_namespaces": [{"binding": "NEWS_STORE"}],
-  "triggers": {"crons": ["0 */2 * * *", "15,30,45 * * * *"]},
-  "observability": {"enabled": true}
+	"name": "greensoko-newswire",
+	"main": "src/index.mjs",
+	"compatibility_date": "2025-11-01",
+	"build": {
+		"command": "node build.mjs"
+	},
+	"kv_namespaces": [
+		{
+			"binding": "NEWS_STORE",
+			"id": "b602fe9c95f249499a637fd1dfd6b058"
+		}
+	],
+	"triggers": {
+		"crons": [
+			"0 */2 * * *",
+			"15,30,45 * * * *"
+		]
+	},
+	"observability": {
+		"enabled": true
+	}
 }
