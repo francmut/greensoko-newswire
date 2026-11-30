@@ -1,5 +1,5 @@
 {
-    "name": "soko-newswire",
+    "name": "greensoko-newswire",
     "private": true,
     "type": "module",
     "scripts": {
@@ -12,5 +12,6 @@
     },
     "engines": {
         "node": ">=22"
-    }
+    },
+    "packageManager": "pnpm@12.18.0"
 }
